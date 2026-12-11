@@ -1,0 +1,11 @@
+# Baseline Profile مكتوب يدوياً: يُترجَم مسبقاً كود الإقلاع والقراءة والبحث.
+# (الأسطر غير المطابقة تُتجاهل بأمان؛ للحصول على ملف دقيق ولّده لاحقاً بـ Macrobenchmark.)
+HSPLma/juris/**;->**(**)**
+HSPLma/juris/ui/**;->**(**)**
+HSPLandroidx/compose/runtime/**;->**(**)**
+HSPLandroidx/compose/ui/**;->**(**)**
+HSPLandroidx/compose/foundation/lazy/**;->**(**)**
+HSPLandroidx/compose/foundation/pager/**;->**(**)**
+HSPLandroidx/compose/material3/**;->**(**)**
+HSPLandroidx/room/**;->**(**)**
+HSPLandroidx/datastore/**;->**(**)**
